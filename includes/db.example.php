@@ -1,9 +1,10 @@
 <?php
 // Database connection using PDO (prepared statements = SQL injection protection)
+// Copy this file, rename the copy to db.php, and enter your own MySQL details.
 const DB_HOST = 'localhost';
 const DB_NAME = 'tutoring_system';
-const DB_USER = 'root';      // XAMPP default. See Part E for a safer restricted account.
-const DB_PASS = 'mysql';          // XAMPP default: empty password
+const DB_USER = 'your_mysql_username';
+const DB_PASS = 'your_mysql_password';
 
 try {
     $pdo = new PDO(
